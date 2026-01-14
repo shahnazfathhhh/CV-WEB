@@ -1,0 +1,122 @@
+:root{
+  --primary:#0f1724;   
+  --accent:#1f77b4;   
+  --muted:#6b7280;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+}
+
+* {box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #0b1220;
+  margin:0;
+  padding:20px;
+}
+
+/* layout */
+.container{
+  display:flex;
+  gap:30px;
+  max-width:1100px;
+  margin:30px auto;
+}
+
+  /* sidebar */
+.side {
+  width: 320px;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(94, 113, 144, 0.08);
+  height: fit-content;
+  background: linear-gradient(135deg, #0d9488, #38bdf8);
+color: white;
+;
+  color: white;
+}
+
+.side .name {
+  color: white !important;}
+.side .title {
+  color: white;}
+.side .contact {
+  color: white; }
+.side .contact a {
+  color: beige;
+  text-decoration: none;
+}
+
+.photo-wrap{
+  width:140px;
+  height:140px;
+  margin:0 auto 12px;
+  border-radius:50%;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#e6eef9, #f3f7fc);
+  border:6px solid #fff;
+  box-shadow:0 6px 18px rgba(15,23,36,0.08);
+}
+.photo-wrap img{width:100%; height:100%; object-fit:cover; display:block}
+.photo-placeholder{color:var(--muted); font-weight:600}
+
+.name{ text-align:center; font-size:1.35rem; margin:6px 0; color:var(--primary)}
+.title{ text-align:center; color:var(--muted); margin-bottom:12px}
+
+/* contact */
+.contact{ font-size:0.95rem; color:var(--muted)}
+.contact a{ color:var(--accent); text-decoration:none}
+
+/* main */
+.main{
+  flex:1;
+  background:var(--card);
+  padding:26px;
+  border-radius:14px;
+  box-shadow:0 8px 24px rgba(15,23,36,0.06);
+}
+
+.school {
+  margin-top: 1rem;   
+  font-weight: bold; 
+}
+
+.section{ margin-bottom:22px}
+.section h2{ color:var(--primary); border-left:4px solid var(--accent); padding-left:10px; margin-bottom:12px}
+
+.item{ margin-bottom:12px}
+.item h4{ margin:0 0 4px 0}
+.item p{ margin:0; color:var(--muted)}
+
+/* pdf */
+.pdf-wrap{ height:520px; border:1px solid #e9eef7; border-radius:8px; overflow:hidden}
+.pdf-wrap iframe{ width:100%; height:100%; border:0}
+
+/* form styles (upload.php) */
+.form-container{
+  max-width:700px;
+  margin:30px auto;
+  background:var(--card);
+  padding:22px;
+  border-radius:12px;
+  box-shadow:0 8px 24px rgba(15,23,36,0.06);
+}
+.form-container label{ display:block; margin-top:10px; color:var(--muted)}
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="url"],
+.form-container textarea{ width:100%; padding:10px; border-radius:8px; border:1px solid #e6eef8; margin-top:6px}
+.form-container button{ margin-top:12px; padding:10px 14px; border-radius:8px; border:0; background:var(--accent); color:white; cursor:pointer}
+.alert{ padding:10px; margin-bottom:12px; border-radius:8px}
+.alert.error{ background:#ffecec; color:#8b1d1d}
+.alert.success{ background:#ecfdf5; color:#0a6b3a}
+
+/* responsive */
+@media (max-width:900px){
+  .container{ flex-direction:column; padding:12px}
+  .side{ width:100% }
+  .pdf-wrap{ height:360px }
+}
